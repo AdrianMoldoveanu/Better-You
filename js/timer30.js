@@ -27,7 +27,7 @@ document.querySelectorAll('.timerl').forEach(button => {
 
 document.querySelectorAll('.timerm').forEach(button => {
     button.addEventListener('click', function () {
-        let seconds = 35;
+        let seconds = 50;
         const display = document.getElementById('display');
         const task = document.getElementById('task');
         const countdown = document.getElementById('countdown');
@@ -54,7 +54,7 @@ document.querySelectorAll('.timerm').forEach(button => {
 
 document.querySelectorAll('.timerh').forEach(button => {
     button.addEventListener('click', function () {
-        let seconds = 35;
+        let seconds = 65;
         const display = document.getElementById('display');
         const task = document.getElementById('task');
         const countdown = document.getElementById('countdown');
