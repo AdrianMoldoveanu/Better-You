@@ -1,4 +1,4 @@
-document.querySelectorAll('.timer').forEach(button => {
+document.querySelectorAll('.timerl').forEach(button => {
     button.addEventListener('click', function () {
         let seconds = 35;
         const display = document.getElementById('display');
